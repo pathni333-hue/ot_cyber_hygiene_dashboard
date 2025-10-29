@@ -1,0 +1,68 @@
+{
+  "Patch Management": {
+    "Framework": "ISA/IEC 62443-2-1 \u00a74.3.3 / NIST PR.IP-12",
+    "Questions": [
+      "Are OS and firmware patches applied within vendor-recommended timelines?",
+      "Are firmware updates tested in a pre-production environment before deployment?",
+      "Is there a rollback plan for failed patches?"
+    ],
+    "Recommendations": [
+      "Establish a documented patch testing and rollback process and track patch timelines."
+    ]
+  },
+  "Access Management": {
+    "Framework": "ISA/IEC 62443-2-1 \u00a74.3.4 / NIST PR.AC-1",
+    "Questions": [
+      "Is multi-factor authentication used for remote access?",
+      "Are shared credentials eliminated and replaced with individual accounts?",
+      "Is least privilege enforced for operator and engineering accounts?"
+    ],
+    "Recommendations": [
+      "Implement MFA for remote, remove shared accounts, and enforce least privilege."
+    ]
+  },
+  "Backup & Recovery": {
+    "Framework": "ISA/IEC 62443-2-1 \u00a74.3.8 / NIST PR.IP-4",
+    "Questions": [
+      "Are offline backups maintained for critical OT assets?",
+      "Are restore procedures tested regularly?",
+      "Is recovery time objective (RTO) defined and measured?"
+    ],
+    "Recommendations": [
+      "Implement offline backups and regular restore testing; document RTOs."
+    ]
+  },
+  "Network Segmentation": {
+    "Framework": "ISA/IEC 62443-3-3 / NIST PR.AC-5",
+    "Questions": [
+      "Is the Purdue Model implemented and enforced?",
+      "Are firewalls and ACLs used to limit lateral movement?",
+      "Is remote vendor access controlled through a jump server or VPN with MFA?"
+    ],
+    "Recommendations": [
+      "Validate segmentation via network mapping and enforce remote access controls."
+    ]
+  },
+  "Monitoring & Logging": {
+    "Framework": "ISA/IEC 62443-2-1 \u00a74.3.9 / NIST DE.DP-4",
+    "Questions": [
+      "Are logs centrally collected from OT devices?",
+      "Are anomaly detection or IDS tools in place for OT protocols?",
+      "Are alerts reviewed and triaged within SLA?"
+    ],
+    "Recommendations": [
+      "Centralise logs and implement OT-aware IDS; define alert triage SLAs."
+    ]
+  },
+  "Policy & Governance": {
+    "Framework": "ISA/IEC 62443-2-1 \u00a74.2 / NIST ID.GV-1",
+    "Questions": [
+      "Is there an OT cyber policy documented and approved?",
+      "Are personnel trained on OT cyber hygiene and incident response?",
+      "Are periodic audits performed to validate controls?"
+    ],
+    "Recommendations": [
+      "Document OT cyber policy, run training, and schedule audits."
+    ]
+  }
+}
